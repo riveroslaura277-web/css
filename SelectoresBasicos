@@ -1,0 +1,12 @@
+h1 {
+  color: darkblue;
+}
+
+.parrafo {
+  font-size: 18px;
+  color: gray;
+}
+
+#principal {
+  background-color: lightyellow;
+}
